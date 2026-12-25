@@ -115,11 +115,11 @@ const jobs=[["Sep 2024 – Present","Noida","SSE, Front End Developer and UI Dev
 ["Nov 2017 – Nov 2020","Noida","IT Executive","Carnival Films Pvt Ltd",["Designed and developed websites for various clients.","Managed company IT infrastructure, systems and networks."]],
 ["Mar 2016 – Nov 2017","Lucknow","Web Designer","Tech Mech Solutions",["Designed and developed websites for various clients."]],
 ["Oct 2015 – Mar 2016","Noida","Project Trainee","Raj Office Solutions",["Gained hands-on experience in web development."]]];
-const pro=[["PVR","Responsive, user-friendly web interface, built at Appinventiv.","React.js, JavaScript, HTML5, CSS3","www.pvrinox.com"],
-["BO-Ecomm Sonny's","E-commerce frontend with responsive UI and reusable components, built at Appinventiv.","React.js, JavaScript, HTML5, CSS3"],
-["Nal Jal Sewa","Water management platform with real-time monitoring and data analytics. Team of 5–7.","React.js, JavaScript, HTML5, CSS3","naljalseva.jjm.gov.in"],
-["Wishfin","Financial platform for loans, credit cards, digital gold and savings accounts. Team of 7–9.","JavaScript, jQuery, Bootstrap, PHP (Laravel), MySQL","wishfin.com"],
-["Wishfin Gold","Platform for buying 24K 99.9% pure gold online. Team of 7–9.","JavaScript, jQuery, Bootstrap, PHP (Laravel), MySQL","wishfin.com/gold-loan-4632"],
+const pro=[["PVR","Responsive, user-friendly web interface with API integration, built at Appinventiv.","React.js, JavaScript, REST APIs, HTML5, CSS3","www.pvrinox.com"],
+["BO-Ecomm Sonny's","E-commerce frontend with responsive UI, reusable components and API integration, built at Appinventiv.","React.js, JavaScript, REST APIs, HTML5, CSS3"],
+["Nal Jal Sewa","Water management platform with real-time monitoring, data analytics and API integration. Team of 5–7.","React.js, JavaScript, REST APIs, HTML5, CSS3","naljalseva.jjm.gov.in"],
+["Wishfin","Financial platform for loans, credit cards, digital gold and savings accounts, with API integration. Team of 7–9.","JavaScript, jQuery, REST APIs, Bootstrap, PHP (Laravel), MySQL","wishfin.com"],
+["Wishfin Gold","Platform for buying 24K 99.9% pure gold online, with API integration. Team of 7–9.","JavaScript, jQuery, REST APIs, Bootstrap, PHP (Laravel), MySQL","wishfin.com/gold-loan-4632"],
 ["Video editing and coaching","My own service website, with a price calculator that sends the estimate on WhatsApp.","HTML, CSS, JavaScript, built with AI","anoop-technical.github.io/anoop-website/","Visit website"]];
 const $=i=>document.getElementById(i),all=q=>[...document.querySelectorAll(q)];
 $('jobs').innerHTML=jobs.map(([d,l,r,c,p])=>`<li class="job"><time>${d}<span>${l}</span></time><div><h3>${r}</h3><p class="co">${c}</p><ul>${p.map(x=>`<li>${x}</li>`).join('')}</ul></div></li>`).join('');
