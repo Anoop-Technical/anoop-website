@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anoop Kumar Pandey portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of a React front end developer. Visitors resize a small browser preview, switch one component between React, Vue, Angular and plain HTML, and read work experience, projects, skills and contact details. Deep teal and white page with a brick red accent. Also an online resume or CV site.">
+<meta name="description" content="Front end developer in New Delhi with 5+ years in React.js, Next.js, JavaScript and Tailwind CSS, using AI tools and generative AI across tech stacks.">
+<meta property="og:title" content="Anoop Kumar Pandey, front end developer"><meta property="og:description" content="React.js, Next.js, UI development and AI-assisted development. View projects and experience.">
+<meta property="og:image" content="https://anoop-technical.github.io/anoop-website/anoop.jpg">
+<meta name="theme-color" content="#0f3d4c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f3d4c'/%3E%3Cpath d='M12 10l-6 6 6 6M20 10l6 6-6 6' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light;--d:#0f3d4c;--s:#dcebee;--a:#c8452f;--i:#13262d}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:#fff;color:var(--i);font:17px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(48px,6vw,88px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+h1,h2,h3,.logo{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,52px);font-weight:800}h2{font-size:clamp(30px,3.6vw,42px);font-weight:800}h3{font-size:21px;font-weight:700}
+p{margin:.6em 0 0;max-width:62ch}a{color:inherit;text-underline-offset:4px}ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+.dark{background:var(--d);color:#fff}.soft{background:var(--s)}
+.top{padding-top:clamp(28px,4vw,52px)}
+.menu{position:sticky;top:0;z-index:9;background:var(--d);color:#fff;padding:0 max(5vw,16px);transition:box-shadow .3s}.menu.up{box-shadow:0 6px 24px #0b2d3859}
+.mi{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.logo{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:700;text-decoration:none;white-space:nowrap}.logo i{display:grid;place-items:center;width:42px;height:42px;border-radius:11px;background:var(--a);font-style:normal;font-size:17px;font-weight:800;transition:transform .4s cubic-bezier(.3,1.7,.5,1)}.logo:hover i{transform:rotate(-10deg) scale(1.08)}
+nav{position:relative;display:flex;align-items:center;gap:2px;padding:5px;border-radius:14px;background:#ffffff17}
+nav a{position:relative;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 15px;border-radius:10px;font-weight:500;font-size:16px;text-decoration:none;transition:color .25s}
+nav svg{width:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;transition:transform .35s cubic-bezier(.3,1.7,.5,1)}nav a:hover svg{transform:translateY(-2px) scale(1.15)}
+nav a.on,nav a.hov{color:var(--d)}nav.hv a.on:not(.hov){color:#fff}
+.pill{position:absolute;left:0;top:5px;height:44px;border-radius:10px;background:#fff;opacity:0;transition:transform .4s cubic-bezier(.16,1,.3,1),width .4s cubic-bezier(.16,1,.3,1),opacity .25s,background .3s}
+nav .cta,nav .cta.on,nav .cta.hov,nav.hv a.cta{background:var(--a);color:#fff;font-weight:700;margin-left:4px;padding:0 20px;transition:filter .2s}nav .cta:hover{filter:brightness(1.14)}
+#tog{display:none;width:48px;height:48px;border:0;border-radius:12px;background:#ffffff1f;color:#fff;cursor:pointer;position:relative}#tog{transition:background .2s}#tog:hover,#tog[aria-expanded=true]{background:var(--a)}#tog:hover i:first-child{transform:translateX(-3px)}#tog:hover i+i{transform:translateX(3px)}#tog i{position:absolute;left:13px;width:22px;height:2.5px;border-radius:2px;background:#fff;top:18px;transition:transform .35s cubic-bezier(.16,1,.3,1)}#tog i+i{top:27px}#tog[aria-expanded=true] i:first-child{transform:translateY(4.5px) rotate(45deg)}#tog[aria-expanded=true] i+i{transform:translateY(-4.5px) rotate(-45deg)}
+.prog{position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--a);transform:scaleX(0);transform-origin:left}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero p{font-size:18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 22px;border:2px solid currentColor;border-radius:8px;background:none;color:inherit;font:700 16px "Red Hat Text",sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s}
+.b:hover{transform:translateY(-2px)}.b:not(.f):hover{background:#fff;border-color:#fff;color:var(--d)}.b.f:hover{background:#b23a26;border-color:#b23a26}.b.f{background:var(--a);border-color:var(--a);color:#fff}
+.win{background:#fff;color:var(--i);border-radius:12px;overflow:hidden;box-shadow:0 24px 50px #0005}
+.bar{--c:3;--x:0;position:relative;display:flex;gap:6px;padding:8px;background:#c6dadf}#stk{--c:4}
+.bar::before{content:"";position:absolute;left:8px;top:8px;bottom:8px;width:calc((100% - 16px - (var(--c) - 1)*6px)/var(--c));border-radius:6px;background:#fff;box-shadow:0 2px 8px #0f3d4c2e;transform:translateX(calc(var(--x)*(100% + 6px)));transition:transform .4s cubic-bezier(.16,1,.3,1)}
+.bar button{position:relative;flex:1 1 0;transition:background .2s,color .2s;min-height:44px;border:0;border-radius:6px;background:none;font:700 15px "Red Hat Text",sans-serif;color:var(--i);cursor:pointer}.bar button[aria-pressed=true]{color:#a83723}@media(hover:hover){.bar button[aria-pressed=false]:hover{background:#ffffff80}}
+.stage{height:446px;background:#eef5f6;padding:16px;display:flex;justify-content:center}
+.view{container-type:inline-size;width:100%;transition:width .6s cubic-bezier(.16,1,.3,1);background:#fff;border-radius:8px;box-shadow:0 2px 10px #0f3d4c33;overflow:hidden}
+.card{display:grid;grid-template-columns:48% 1fr;height:100%}
+.card img{width:100%;height:100%;object-fit:cover;display:block}
+.card>div{padding:18px;align-self:center}.card b{font:800 23px/1.15 "Red Hat Display",sans-serif;display:block}.card p{font-size:15px;margin:6px 0 12px;line-height:1.4}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips li{background:var(--s);border-radius:5px;padding:3px 9px;font-size:14px;font-weight:500}
+@container (max-width:370px){.card{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto}.card>div{padding:12px 14px;align-self:start}.card b{font-size:20px}.card p{margin:2px 0 8px}.card img{object-position:50% 22%}}
+@container (max-width:240px){.chips li:nth-child(n+5){display:none}}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,48px);margin-top:28px}
+.three>div{border-top:3px solid var(--d);padding-top:16px}
+.demo{margin-top:40px;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 14px 34px #0f3d4c26}
+.ask{padding:16px 20px;display:flex;flex-wrap:wrap;gap:4px 14px;min-height:60px}.ask b{color:var(--a)}
+.split{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+pre{margin:0;padding:20px;background:#0b2d38;color:#e6f3f5;font:15px/1.6 ui-monospace,Menlo,Consolas,monospace;overflow:auto;height:300px;tab-size:2}
+.res{display:grid;place-content:center;justify-items:center;padding:24px;text-align:center}.res p{font-size:15px;color:#48606a}
+#like{min-height:60px;padding:8px 28px;border:0;border-radius:30px;background:var(--a);color:#fff;font:700 24px "Red Hat Display",sans-serif;cursor:pointer;transition:transform .15s}#like:hover{background:#b23a26;transform:scale(1.05)}#like:active{transform:scale(.92)}
+.job{display:grid;grid-template-columns:210px minmax(0,1fr);gap:6px 40px;padding:24px 0;border-top:2px solid #c6dadf}
+.job time{font-weight:700;color:var(--a)}.job span{display:block;font-weight:400;color:#48606a}.job .co{font-weight:500;margin:2px 0 8px}
+.job li li,.job div li{padding-left:18px;position:relative;margin-top:4px;max-width:70ch}.job div li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:2px;background:var(--a)}
+.pro{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;margin-top:28px}
+.pro li{grid-column:span 2;background:#ffffff14;border-radius:10px;padding:22px;display:flex;flex-direction:column}
+.pro li{transition:opacity .8s,transform .9s cubic-bezier(.16,1,.3,1),background .25s}.pro li:hover{background:#ffffff26}.pro a:hover,.line a:hover{text-decoration:underline;text-decoration-color:var(--a);text-decoration-thickness:3px}.pro p{margin-bottom:14px}.pro small{font-size:14px;margin-top:auto;color:#cfe2e7}.pro a{margin-top:10px;font-weight:700;overflow-wrap:anywhere}
+.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin:24px 0 0}.sk div{padding:14px 0;border-top:2px solid #b3cfd6}.sk dt{font-weight:700}.sk dd{margin:0}
+.edu{margin-top:52px}.edu .three{margin-top:20px}.edu .three b{display:block;font:800 32px/1.2 "Red Hat Display",sans-serif}
+.line{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;padding:14px 0;border-top:2px solid #ffffff2e}.line a{font:700 clamp(20px,2.6vw,28px) "Red Hat Display",sans-serif;text-decoration:none;overflow-wrap:anywhere}
+.lines{margin-top:28px;border-bottom:2px solid #ffffff2e}.line{min-height:80px}
+@media(max-width:760px){.split{grid-template-columns:minmax(0,1fr)}.bar button{padding:0 4px}pre{font-size:13px;padding:14px;height:270px}.hero,.three,.sk{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr)}.pro li{grid-column:1/-1}.job time span{display:inline;margin-left:8px}.btns .b{flex:1 1 auto}.stage{padding:10px}}
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .9s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--n,0)*80ms)}.js .rv.on{opacity:1;transform:none}
+@media(max-width:860px){.mi{height:66px}#tog{display:block}.pill{display:none}
+nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:4px;padding:10px max(5vw,16px) 22px;border-radius:0 0 18px 18px;background:var(--d);box-shadow:0 22px 34px #0b2d3866;visibility:hidden;opacity:0;transform:translateY(-14px);transition:opacity .25s,transform .35s cubic-bezier(.16,1,.3,1),visibility .35s}
+.open nav{visibility:visible;opacity:1;transform:none}
+nav a{min-height:54px;font-size:19px;gap:14px;opacity:0;transform:translateX(-18px);transition:opacity .35s,transform .45s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--k)*50ms)}.open nav a{opacity:1;transform:none}nav svg{width:22px}
+nav a.on,nav a.hov{background:#fff;color:var(--d)}nav.hv a.on:not(.hov):not(.cta){background:#ffffff1f;color:#fff}nav .cta{justify-content:center;margin:8px 0 0!important;transition:opacity .35s,transform .45s;transition-delay:.2s}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{.js .rv{opacity:1;transform:none}}
+</style></head><body>
+<div class="menu" id="menu"><div class="mi"><a class="logo" href="#top"><i aria-hidden="true">AP</i><span>Anoop Kumar Pandey</span></a>
+<button id="tog" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button>
+<nav id="nav" aria-label="Main"><span class="pill" id="pill" aria-hidden="true"></span><a href="#ai"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.2 6.8L21 12l-6.800 2.200L12 21l-2.200-6.800L3 12l6.800-2.200z"/></svg>AI</a><a href="#experience"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16v11H4zM9 8V5h6v3M4 13h16"/></svg>Experience</a><a href="#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>Projects</a><a href="#skills"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>Skills</a><a class="cta" href="#contact">Contact</a></nav></div><div class="prog" id="prog"></div></div>
+<header class="band dark top" id="top"><div class="in">
+<div class="hero"><div><h1>React front end developer who builds with AI</h1>
+<p>I have 5+ years of hands-on experience turning Figma designs into responsive, reusable interfaces with React.js, JavaScript and Tailwind CSS. I currently work at Appinventiv, Noida.</p>
+<div class="btns"><a class="b f" href="#projects">See my projects</a><a class="b" href="#contact">Contact me</a></div></div>
+<div class="win"><div class="bar" role="group" aria-label="Preview size"><button aria-pressed="true" data-w="100%">Desktop</button><button aria-pressed="false" data-w="330px">Tablet</button><button aria-pressed="false" data-w="216px">Phone</button></div>
+<div class="stage"><div class="view" id="view"><div class="card"><img src="anoop.jpg" alt="Anoop Kumar Pandey" width="800" height="800"><div><b>Anoop Kumar Pandey</b><p>SSE, Front End Developer<br>New Delhi, India</p><ul class="chips"><li>React.js</li><li>Next.js</li><li>JavaScript</li><li>AI tools</li><li>Tailwind CSS</li><li>Figma</li></ul></div></div></div></div></div>
+</div></div></header>
+<main>
+<section class="band soft" id="ai"><div class="in"><h2>I use AI with any tech stack</h2><div class="three">
+<div><h3>Any stack</h3><p>React and Next.js are my daily tools. With AI I can also read, build and debug in stacks outside them.</p></div>
+<div><h3>Generative AI</h3><p>I prompt generative AI for code, UI ideas and content, and review the output before it goes into a project.</p></div>
+<div><h3>Tools I use</h3><p>Claude AI and Cursor AI, alongside Git, Figma and Jira.</p></div></div>
+<div class="demo"><div class="ask"><b>Prompt</b><span id="ask"></span></div>
+<div class="bar" id="stk" role="group" aria-label="Tech stack"><button aria-pressed="true">React</button><button aria-pressed="false">Vue</button><button aria-pressed="false">Angular</button><button aria-pressed="false">HTML</button></div>
+<div class="split"><pre tabindex="0" aria-label="Code"><code id="code"></code></pre><div class="res"><button id="like" aria-label="Like"><span aria-hidden="true">♥</span> <b id="cnt">0</b></button><p>Try it: the same button in every stack</p></div></div></div></div></section>
+<section class="band" id="experience"><div class="in"><h2>Experience</h2><ul id="jobs" style="margin-top:28px"></ul></div></section>
+<section class="band dark" id="projects"><div class="in"><h2>Projects</h2><ul class="pro" id="pro"></ul></div></section>
+<section class="band soft" id="skills"><div class="in"><h2>Skills</h2><dl class="sk">
+<div><dt>Languages</dt><dd>HTML5, CSS3, JavaScript, ES6</dd></div><div><dt>Frameworks and libraries</dt><dd>React.js, Next.js, jQuery, Bootstrap, Tailwind CSS, MUI</dd></div>
+<div><dt>AI</dt><dd>Claude AI, Cursor AI, generative AI, AI-assisted development across tech stacks</dd></div><div><dt>Design</dt><dd>Figma, Adobe XD</dd></div>
+<div><dt>Styling and APIs</dt><dd>LESS, SASS, REST APIs</dd></div><div><dt>Tools</dt><dd>Git, Jira, Metischat</dd></div>
+<div><dt>Practices</dt><dd>Reusable and testable components, responsive UI, cross-browser compatibility</dd></div><div><dt>Working with people</dt><dd>Team collaboration, task estimation, production bug resolution. English and Hindi.</dd></div></dl>
+<div class="edu"><h2>Education</h2><div class="three"><div><b>73.58%</b>B.Tech, GBTU University</div><div><b>73%</b>12th, UP Board</div><div><b>64.33%</b>10th, UP Board</div></div></div></div></section>
+<section class="band dark" id="contact"><div class="in"><h2>Contact</h2><div class="lines">
+<div class="line"><a href="mailto:anoopandey15@gmail.com">anoopandey15@gmail.com</a><button class="b" data-copy="anoopandey15@gmail.com">Copy email</button></div>
+<div class="line"><a href="https://wa.me/919554639541?text=Hi%20Anoop%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener">WhatsApp</a><span>Send me a message</span></div>
+<div class="line"><a href="tel:+919554639541">+91 95546 39541</a><button class="b" data-copy="+919554639541">Copy number</button></div>
+<div class="line"><a href="https://www.linkedin.com/in/anoopandey">LinkedIn</a><span>linkedin.com/in/anoopandey</span></div>
+<div class="line"><a href="https://github.com/Anoop-Technical">GitHub</a><span>github.com/Anoop-Technical</span></div></div></div></section></main>
+<script>{
+const jobs=[["Sep 2024 – Present","Noida","SSE, Front End Developer and UI Developer","Appinventiv",["Build and maintain reusable React.js components for responsive web interfaces.","Convert Figma designs into responsive, user-friendly interfaces.","Integrate frontend components with backend services through APIs.","Work with designers and developers on UI enhancements and production issues."]],
+["Dec 2023 – Sep 2024","Delhi","Front End Developer","ADG Online Solutions Pvt. Ltd.",["Implemented UI/UX designs with React.js, JavaScript, jQuery and Figma.","Worked extensively with APIs and frontend integrations.","Ensured cross-browser compatibility for mobile and handheld devices."]],
+["Oct 2021 – Nov 2023","Noida","UI Developer","Mywish MarketPlaces Pvt Ltd",["Developed interfaces for personal loans, home loans and credit cards.","Key contributor to Wishfin and Gold Wishfin."]],
+["Nov 2020 – Sep 2021","Noida","UI Developer","Thinksys Software Pvt Ltd",["Designed and developed responsive web applications with cross-functional teams."]],
+["Nov 2017 – Nov 2020","Noida","IT Executive","Carnival Films Pvt Ltd",["Designed and developed websites for various clients.","Managed company IT infrastructure, systems and networks."]],
+["Mar 2016 – Nov 2017","Lucknow","Web Designer","Tech Mech Solutions",["Designed and developed websites for various clients."]],
+["Oct 2015 – Mar 2016","Noida","Project Trainee","Raj Office Solutions",["Gained hands-on experience in web development."]]];
+const pro=[["PVR","Responsive, user-friendly web interface, built at Appinventiv.","React.js, JavaScript, HTML5, CSS3","www.pvrinox.com"],
+["BO-Ecomm Sonny's","E-commerce frontend with responsive UI and reusable components, built at Appinventiv.","React.js, JavaScript, HTML5, CSS3"],
+["Nal Jal Sewa","Water management platform with real-time monitoring and data analytics. Team of 5–7.","React.js, JavaScript, HTML5, CSS3","naljalseva.jjm.gov.in"],
+["Wishfin","Financial platform for loans, credit cards, digital gold and savings accounts. Team of 7–9.","JavaScript, jQuery, Bootstrap, PHP (Laravel), MySQL","wishfin.com"],
+["Wishfin Gold","Platform for buying 24K 99.9% pure gold online. Team of 7–9.","JavaScript, jQuery, Bootstrap, PHP (Laravel), MySQL","wishfin.com/gold-loan-4632"],
+["Video editing and coaching","My own service website, with a price calculator that sends the estimate on WhatsApp.","HTML, CSS, JavaScript, built with AI","anoop-technical.github.io/anoop-website/","Visit website"]];
+const $=i=>document.getElementById(i),all=q=>[...document.querySelectorAll(q)];
+$('jobs').innerHTML=jobs.map(([d,l,r,c,p])=>`<li class="job"><time>${d}<span>${l}</span></time><div><h3>${r}</h3><p class="co">${c}</p><ul>${p.map(x=>`<li>${x}</li>`).join('')}</ul></div></li>`).join('');
+$('pro').innerHTML=pro.map(([n,d,t,u,l])=>`<li><h3>${n}</h3><p>${d}</p><small>${t}</small>${u?`<a href="https://${u}" target="_blank" rel="noopener">${l||u}</a>`:''}</li>`).join('');
+// Menu: sliding pill, active section, progress line, mobile panel
+const nav=$('nav'),links=[...nav.querySelectorAll('a')],pill=$('pill'),tog=$('tog'),menu=$('menu');let cur=null;
+links.forEach((a,k)=>a.style.setProperty('--k',k));
+const move=a=>{const ok=a&&!a.classList.contains('cta');const first=ok&&pill.style.opacity!=='1';if(first)pill.style.transition='opacity .2s';pill.style.opacity=ok?1:0;if(ok){pill.style.width=a.offsetWidth+'px';pill.style.transform=`translateX(${a.offsetLeft}px)`;if(first){void pill.offsetWidth;pill.style.transition=''}}};
+const hov=a=>{links.forEach(x=>x.classList.toggle('hov',x===a));nav.classList.toggle('hv',!!a&&!(a.classList.contains('cta')&&innerWidth>860));move(a&&!a.classList.contains('cta')?a:cur)};
+links.forEach(a=>{a.onpointerenter=e=>{if(e.pointerType==='mouse')hov(a)};a.onclick=()=>open(false)});nav.onpointerleave=()=>hov(null);
+const open=v=>{menu.classList.toggle('open',v);tog.setAttribute('aria-expanded',v)};
+// Mouse: hover opens the panel, a click right after keeps it open, leaving closes it. Touch: tap toggles.
+let hovAt=0,shut;
+tog.onpointerenter=e=>{if(e.pointerType==='mouse'&&!menu.classList.contains('open')){open(true);hovAt=Date.now()}};
+menu.onpointerenter=()=>clearTimeout(shut);
+menu.onpointerleave=e=>{if(e.pointerType==='mouse')shut=setTimeout(()=>open(false),350)};
+tog.onclick=()=>{if(Date.now()-hovAt<700)return;open(!menu.classList.contains('open'))};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('open')){open(false);tog.focus()}});
+document.addEventListener('pointerdown',e=>{if(!menu.contains(e.target))open(false)});
+const spy=()=>{const y=scrollY,max=document.documentElement.scrollHeight-innerHeight;menu.classList.toggle('up',y>8);$('prog').style.transform=`scaleX(${max>0?Math.min(1,y/max):0})`;
+let n=null;links.forEach(a=>{if($(a.hash.slice(1)).getBoundingClientRect().top<innerHeight*.4)n=a});if(max>0&&y>=max-4)n=links.at(-1);
+if(n!==cur){cur=n;links.forEach(a=>{a.classList.toggle('on',a===n);a===n?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')});if(!nav.querySelector('.hov:not(.cta)'))move(n)}};
+addEventListener('scroll',spy,{passive:true});addEventListener('resize',()=>{spy();move(cur)});document.fonts?.ready.then(()=>move(cur));spy();
+const bs=all('.win .bar button'),pick=b=>{bs.forEach(x=>x.setAttribute('aria-pressed',x===b));b.parentNode.style.setProperty('--x',bs.indexOf(b));$('view').style.width=b.dataset.w};
+let t=[];const stop=()=>t.forEach(clearTimeout);document.querySelector('.win').onpointerenter=stop;
+bs.forEach(b=>{b.onclick=()=>{stop();pick(b)};b.onpointerenter=e=>{if(e.pointerType==='mouse'){stop();pick(b)}}});
+const src=[`import { useState } from "react";
+
+export default function LikeButton() {
+  const [likes, setLikes] = useState(0);
+
+  return (
+    <button onClick={() => setLikes(likes + 1)}>
+      ♥ {likes}
+    </button>
+  );
+}`,`<script setup>
+import { ref } from "vue";
+
+const likes = ref(0);
+<\/script>
+
+<template>
+  <button @click="likes++">
+    ♥ {{ likes }}
+  </button>
+</template>`,`import { Component, signal } from "@angular/core";
+
+@Component({
+  selector: "like-button",
+  template: \`<button (click)="add()">♥ {{ likes() }}</button>\`,
+})
+export class LikeButton {
+  likes = signal(0);
+  add() { this.likes.update(n => n + 1); }
+}`,`<button id="like">♥ <b>0</b></button>
+
+<script>
+  const btn = document.querySelector("#like");
+  let likes = 0;
+
+  btn.addEventListener("click", () => {
+    btn.querySelector("b").textContent = ++likes;
+  });
+<\/script>`],calm=matchMedia('(prefers-reduced-motion:reduce)').matches,st=all('#stk button');
+let ty,likes=0;const stack=i=>{clearInterval(ty);st.forEach((b,k)=>b.setAttribute('aria-pressed',k===i));$('stk').style.setProperty('--x',i);$('ask').textContent=`Build a like button with a counter in ${st[i].textContent}`;let n=0;const c=$('code');if(calm){c.textContent=src[i];return}
+ty=setInterval(()=>{n+=5;c.textContent=src[i].slice(0,n);if(n>=src[i].length)clearInterval(ty)},16)};
+let pickT,now=0;const pickS=i=>{clearTimeout(pickT);if(i!==now){now=i;stack(i)}};
+st.forEach((b,i)=>{b.onclick=()=>pickS(i);b.onpointerenter=e=>{if(e.pointerType==='mouse'){clearTimeout(pickT);pickT=setTimeout(()=>pickS(i),110)}};b.onpointerleave=()=>clearTimeout(pickT)});stack(0);$('like').onclick=()=>$('cnt').textContent=++likes;
+all('[data-copy]').forEach(b=>{const s=b.textContent;b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch{b.textContent='Could not copy'}setTimeout(()=>b.textContent=s,1800)}});
+if(!calm&&'IntersectionObserver' in window){
+all('.hero>div:first-child>*,.win,main h2,.three>div,.demo,.job,.pro li,.sk div,.line').forEach(e=>{e.classList.add('rv');e.style.setProperty('--n',[...e.parentNode.children].indexOf(e)%4)});
+document.documentElement.classList.add('js');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.05});
+requestAnimationFrame(()=>all('.rv').forEach(e=>io.observe(e)));
+t=[1,2,0].map((k,i)=>setTimeout(()=>pick(bs[k]),1800+i*1700))}
+}</script></body></html>
